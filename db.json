@@ -1,0 +1,92 @@
+{
+  "usuarios": [
+    {
+      "id": "u1",
+      "nombre": "Administrador General",
+      "email": "juandavidlaverde1441@gmail.com",
+      "password": "admin123",
+      "rol": "ADMIN"
+    },
+    {
+      "id": "u2",
+      "nombre": "Administrador Coordinador",
+      "email": "admincoordinador@iconotech.com",
+      "password": "user123",
+      "rol": "COORDINADOR"
+    }
+  ],
+  "servicios": [
+    {
+      "id": "s1",
+      "nombre": "Desarrollo de Aplicaciones Web",
+      "descripcion": "Construcción de aplicaciones web modernas, responsivas y escalables.",
+      "categoria": "Desarrollo",
+      "precioReferencia": 3500000,
+      "duracionEstimada": "4 semanas",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "s2",
+      "nombre": "Desarrollo de Aplicaciones Móviles",
+      "descripcion": "Creación de apps móviles nativas o híbridas para Android y iOS.",
+      "categoria": "Desarrollo",
+      "precioReferencia": 5000000,
+      "duracionEstimada": "6 semanas",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "s3",
+      "nombre": "Consultoría en Arquitectura de Software",
+      "descripcion": "Análisis y diseño de arquitecturas robustas, seguras y escalables.",
+      "categoria": "Consultoría",
+      "precioReferencia": 2500000,
+      "duracionEstimada": "8 horas",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "s4",
+      "nombre": "Integración de Sistemas y APIs",
+      "descripcion": "Conexión de sistemas mediante APIs REST, microservicios y middleware.",
+      "categoria": "Desarrollo",
+      "precioReferencia": 4000000,
+      "duracionEstimada": "3 semanas",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "s5",
+      "nombre": "Capacitación en Pruebas de Software",
+      "descripcion": "Taller práctico sobre pruebas de caja negra, blanca y automatización básica.",
+      "categoria": "Capacitación",
+      "precioReferencia": 900000,
+      "duracionEstimada": "12 horas",
+      "estado": "INACTIVO"
+    },
+    {
+      "id": "s6",
+      "nombre": "Mantenimiento Preventivo y Correctivo",
+      "descripcion": "Soporte técnico especializado para asegurar la operatividad continua de plataformas existentes.",
+      "categoria": "Soporte",
+      "precioReferencia": 1200000,
+      "duracionEstimada": "Mensual",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "s7",
+      "nombre": "Auditoría de Seguridad Informática",
+      "descripcion": "Análisis exhaustivo de vulnerabilidades y pruebas de penetración para proteger activos digitales.",
+      "categoria": "Consultoría",
+      "precioReferencia": 3200000,
+      "duracionEstimada": "2 semanas",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "s8",
+      "nombre": "Taller de Clean Code y SOLID",
+      "descripcion": "Capacitación avanzada para equipos de desarrollo enfocada en código limpio y arquitectura mantenible.",
+      "categoria": "Capacitación",
+      "precioReferencia": 1500000,
+      "duracionEstimada": "16 horas",
+      "estado": "ACTIVO"
+    }
+  ]
+}
